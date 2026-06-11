@@ -20,7 +20,9 @@ public class Water_Test : ModuleRules
 			"UMG",
 			"Slate",
 			"Water",
-			"PhysicsCore"
+			"PhysicsCore",
+			"PCG",
+			"Landscape"
 		});
 
 		PrivateDependencyModuleNames.AddRange(new string[] { });
@@ -28,6 +30,7 @@ public class Water_Test : ModuleRules
 		PublicIncludePaths.AddRange(new string[] {
 			"Water_Test",
 			"Water_Test/Boat",
+			"Water_Test/PCG",
 			"Water_Test/AI",
 			"Water_Test/Variant_Platforming",
 			"Water_Test/Variant_Platforming/Animation",
